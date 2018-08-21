@@ -107,17 +107,5 @@ PROXIMITY SEARCHING
 "chief officer"~1
 "chief officer"~N
 
-### configuration files
 
-solr.xml—Defines properties related to administration, logging, sharding, and SolrCloud
-solrconfig.xml—Defines the main settings for a specific Solr core
-schema.xml—Defines the structure of your index, including fields and field types
-
-mainsetting- solrconfig.xml - intializes the core
-/solr/solr-4.7.0/example/solr/collection1/conf
-
-Request Handling
-Requests to Solr happen over HTTP
-query Solr, then you send an HTTP GET request
-if you want to index a document in Solr, you use an HTTP POST request
 
